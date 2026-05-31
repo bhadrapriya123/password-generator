@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #1e2a35;
+  padding: 40px;
+  border-radius: 20px;
+  width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+h1 {
+  text-align: center;
+  color: #00d4aa;
+  margin-bottom: 30px;
+  font-size: 26px;
+}
+
+.password-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.password-box input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #00d4aa;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #111e27;
+  color: #00d4aa;
+  outline: none;
+  letter-spacing: 2px;
+}
+
+.password-box button {
+  padding: 12px 20px;
+  background: #00d4aa;
+  color: #111;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.password-box button:hover {
+  opacity: 0.85;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: #ccc;
+  font-size: 15px;
+}
+
+.option input[type="range"] {
+  flex: 1;
+  accent-color: #00d4aa;
+}
+
+.option input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #00d4aa;
+  cursor: pointer;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #00d4aa, #00a884);
+  color: #111;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.generate-btn:hover {
+  opacity: 0.9;
+}
